@@ -1,21 +1,4 @@
 <?php
-/*
-  AndyScans
-  This one file runs the whole website.
-
-  How to run it:
-  1. Install XAMPP and start Apache and MySQL.
-  2. Put these files in one folder inside xampp/htdocs (for example htdocs/andyscans):
-     index.php, styles.css, script.js, logo.jpg and .htaccess
-     (.htaccess lets people upload bigger pictures, up to 25 MB)
-  3. Open http://localhost/andyscans/ in your browser.
-
-  The database and the tables are made automatically the first time you open it.
-  Pictures that people upload are saved in a folder called uploads (the site makes it by itself).
-  The first member that registers becomes the admin and gets an Admin button.
-  If your MySQL has a password, type it in DB_PASS below.
-*/
-
 session_start();
 
 define("DB_HOST", "localhost");
